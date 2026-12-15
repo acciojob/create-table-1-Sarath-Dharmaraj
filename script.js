@@ -1,10 +1,8 @@
-let count = 2
 function insert_Row() {
     //Write your code here
-	++count;
 	const table = document.getElementById('sampleTable')
-	const row = `<tr><td>Row${count} cell1</td> 
-		<td>Row${count} cell2</td></tr>`
+	const row = `<tr><td>New Cell1</td> 
+		<td>New Cell2</td></tr>`
 
-	table.innerHTML += row
+	table.innerHTML = row + table.innerHTML
 }
